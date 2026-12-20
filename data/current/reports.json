@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:19:35.486418-08:00",
+  "generated_at": "2026-12-20T10:17:09.249043-08:00",
   "reports": [
     {
       "source_key": "cei",
@@ -11,8 +11,8 @@
       "stale_relevant_count": 0,
       "used_browser": false,
       "serving_stale": false,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
-      "last_success_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
+      "last_success_at": "2026-12-20T10:16:11.831251-08:00",
       "notes": [],
       "errors": []
     },
@@ -26,13 +26,13 @@
       "stale_relevant_count": 18,
       "used_browser": false,
       "serving_stale": true,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
       "last_success_at": "2026-08-06T08:23:36.267188-07:00",
       "notes": [
         "Serving 18 last-known-good lead(s) until this source recovers."
       ],
       "errors": [
-        "405 Client Error: Not Allowed for url: https://careers-emcorgroup.icims.com/jobs/search?ss=1&searchKeyword=apprentice&searchRelation=keyword_all&mobile=false&width=1366&height=500&bga=true&needsRedirect=false&jan1offset=-480&jun1offset=-420&in_iframe=1"
+        "HTTPSConnectionPool(host='careers-emcorgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=apprentice&searchRelation=keyword_all&mobile=false&width=1366&height=500&bga=true&needsRedirect=false&jan1offset=-480&jun1offset=-420&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-emcorgroup.icims.com', port=443): Failed to resolve 'careers-emcorgroup.icims.com' ([Errno -2] Name or service not known)\"))"
       ]
     },
     {
@@ -45,13 +45,13 @@
       "stale_relevant_count": 5,
       "used_browser": false,
       "serving_stale": true,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
       "last_success_at": "2026-08-06T08:23:36.267188-07:00",
       "notes": [
         "Serving 5 last-known-good lead(s) until this source recovers."
       ],
       "errors": [
-        "405 Client Error: Not Allowed for url: https://careers-bergelectric.icims.com/jobs/search?ss=1&searchKeyword=apprentice&searchRelation=keyword_all&mobile=false&width=1366&height=500&bga=true&needsRedirect=false&jan1offset=-480&jun1offset=-420&in_iframe=1"
+        "HTTPSConnectionPool(host='careers-bergelectric.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=apprentice&searchRelation=keyword_all&mobile=false&width=1366&height=500&bga=true&needsRedirect=false&jan1offset=-480&jun1offset=-420&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-bergelectric.icims.com', port=443): Failed to resolve 'careers-bergelectric.icims.com' ([Errno -2] Name or service not known)\"))"
       ]
     },
     {
@@ -64,8 +64,8 @@
       "stale_relevant_count": 0,
       "used_browser": false,
       "serving_stale": false,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
-      "last_success_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
+      "last_success_at": "2026-12-20T10:16:11.831251-08:00",
       "notes": [],
       "errors": []
     },
@@ -79,8 +79,8 @@
       "stale_relevant_count": 0,
       "used_browser": false,
       "serving_stale": false,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
-      "last_success_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
+      "last_success_at": "2026-12-20T10:16:11.831251-08:00",
       "notes": [
         "Oregon Apprenticeship currently marks 15 Inside Electrician program entries as open statewide.",
         "Skipped 2 committee entry where a direct committee page currently says applications are closed or paused.",
@@ -98,8 +98,8 @@
       "stale_relevant_count": 0,
       "used_browser": false,
       "serving_stale": false,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
-      "last_success_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
+      "last_success_at": "2026-12-20T10:16:11.831251-08:00",
       "notes": [
         "Washington L&I currently lists 10 inside wireman / inside electrician pathways from the public directory.",
         "3 Washington pathways explicitly cover Oregon counties or Oregon-wide service areas.",
@@ -117,8 +117,8 @@
       "stale_relevant_count": 0,
       "used_browser": false,
       "serving_stale": false,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
-      "last_success_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
+      "last_success_at": "2026-12-20T10:16:11.831251-08:00",
       "notes": [
         "California DIR public works search currently lists 33 unique Electrical & Electronic apprenticeship sponsors.",
         "County coverage was aggregated across 58 California county searches.",
@@ -136,8 +136,8 @@
       "stale_relevant_count": 0,
       "used_browser": false,
       "serving_stale": false,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
-      "last_success_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
+      "last_success_at": "2026-12-20T10:16:11.831251-08:00",
       "notes": [],
       "errors": []
     },
@@ -151,8 +151,8 @@
       "stale_relevant_count": 0,
       "used_browser": false,
       "serving_stale": false,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
-      "last_success_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
+      "last_success_at": "2026-12-20T10:16:11.831251-08:00",
       "notes": [],
       "errors": []
     },
@@ -166,8 +166,8 @@
       "stale_relevant_count": 0,
       "used_browser": false,
       "serving_stale": false,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
-      "last_success_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
+      "last_success_at": "2026-12-20T10:16:11.831251-08:00",
       "notes": [],
       "errors": []
     },
@@ -181,8 +181,8 @@
       "stale_relevant_count": 0,
       "used_browser": false,
       "serving_stale": false,
-      "last_attempt_at": "2026-12-19T10:19:00.516586-08:00",
-      "last_success_at": "2026-12-19T10:19:00.516586-08:00",
+      "last_attempt_at": "2026-12-20T10:16:11.831251-08:00",
+      "last_success_at": "2026-12-20T10:16:11.831251-08:00",
       "notes": [
         "The Kiewit union craft page currently behaves like an interest form rather than an openings feed."
       ],
